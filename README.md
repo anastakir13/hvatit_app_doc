@@ -132,4 +132,4 @@ Vorrat,Vorräte,Tabletten,Haushalt,Tracker,Erinnerung,nachkaufen,Bestand,Waschmi
 
 ## Credits
 
-App icon based on the "shopping-basket" icon from [Lucide](https://lucide.dev) (ISC License).
+App icon based on the "basket" icon from Phosphor Icons (MIT License).
