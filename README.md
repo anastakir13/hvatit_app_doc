@@ -21,7 +21,7 @@ Documentation and App Store metadata for **Hvatit**, an iOS app that tracks ever
 | In-app purchases | None |
 | Age rating | 4+ |
 | Data collection | None (all data stays on the device) |
-| Copyright | © 2026 YOUR LEGAL NAME |
+| Copyright | © Anastasia Thiessen|
 
 ---
 
