@@ -113,22 +113,6 @@ Vorrat,Vorräte,Tabletten,Haushalt,Tracker,Erinnerung,nachkaufen,Bestand,Waschmi
 
 **Data Not Collected.** Hvatit stores all entered data (items, amounts, categories) locally on the device with SwiftData. Nothing is sent to a server, and the app contains no analytics, advertising or tracking.
 
-## Release checklist
-
-- [x] Apple Developer Program account
-- [x] App icon 1024×1024
-- [x] Privacy Policy page
-- [x] Support page
-- [x] App Store texts (EN/DE)
-- [ ] Account confirmed by Apple
-- [ ] Team set to paid account in Xcode (Signing & Capabilities)
-- [ ] App created in App Store Connect
-- [ ] Screenshots (iPhone 6.9", at least 1, up to 10)
-- [ ] Age rating questionnaire
-- [ ] App Privacy questionnaire
-- [ ] DSA trader status (EU): not a trader
-- [ ] Build archived and uploaded from Xcode
-- [ ] Submitted for review
 
 ## Credits
 
